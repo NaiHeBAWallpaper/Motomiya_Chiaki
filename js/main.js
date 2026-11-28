@@ -43,7 +43,8 @@ const subtitleLocales = {
 	Chinese: 'zh-Hans',
 	TraditionalChinese: 'zh-Hant',
 	Japanese: 'ja',
-	Korean: 'ko'
+	Korean: 'ko',
+	Thai: 'th'
 };
 
 const CHARACTER = 'CH0238';
@@ -62,12 +63,12 @@ const AUDIO_DETAIL = [
 				"居眠りする先生の顔！次号の表紙にピッタリです！"
 			],
 			English: [
-				"Ahaha, I've took the picture!",
-				"Your dozing face would make the perfect main cover for next week's volume!"
+				"Ahaha! Yes! Got it! Perfect shot!",
+				"Sensei's dozing face! It'll be great for next issue's cover!"
 			],
 			Chinese: [
-				"啊哈哈！机会抓住！",
-				"睡着的老师的模样，正适合下周的周刊头版！"
+				"啊哈哈哈！好耶！被我抓拍到啦！",
+				"老师的睡颜！下期封面就是它啦~！"
 			],
 			TraditionalChinese: [
 				"啊哈哈！按下快門的好時機，被我捕捉到了！",
@@ -76,7 +77,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"아하핫! 셔터 찬스, 잡았습니다!",
 				"선생님의 졸던 표정! 다음 호 표지 감이라구요~!"
-			]
+			],
+			Thai: ["อะฮ่าฮ่า! ได้จังหวะกดชัตเตอร์แล้ว!","หน้าคุณครูตอนสัปหงก! เหมาะเอาขึ้นปกฉบับหน้าเลยละค่ะ~!"]
 		}
 	},
 	{
@@ -86,12 +88,12 @@ const AUDIO_DETAIL = [
 				"さっすが私！またスクープをゲットしちゃいました～！"
 			],
 			English: [
-				"Now we're all set for the special edition of \"Weekly Pandemonium\"!",
-				"Good job me, getting another amazing scoop!"
+				"That's a wrap for this special issue of \"Weekly Pandemonium Society\"!",
+				"I, Chiaki, have scored myself yet another exclusive report!"
 			],
 			Chinese: [
-				"这样一来万魔殿的周刊特集的准备就万无一失了！",
-				"真不愧是我！又抓拍到独家新闻了～！"
+				"有了这张照片，《万魔殿周刊》特辑的取材就完成了！",
+				"我千明的名头，可不是吹的吧！大独家到手咯~！"
 			],
 			TraditionalChinese: [
 				"這樣《週刊萬魔殿》特刊號的準備就萬無一失了！",
@@ -100,7 +102,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"이걸로 <주간 만마전> 특집호도 준비 만전!",
 				"역시 이 치아키, 이번에도 특종을 잡아냈네요~!"
-			]
+			],
+			Thai: ["เตรียม <แพนเดโมเนียม โซไซตี้รายสัปดาห์> ฉบับพิเศษเสร็จแล้ว!","จิอากิคนนี้ ทำสกู๊ปพิเศษได้อีกแล้วนะคะ~!"]
 		}
 	},
 	{
@@ -109,17 +112,18 @@ const AUDIO_DETAIL = [
 				"ふふっ、書記の行動力、侮っちゃいけませんよ～？"
 			],
 			English: [
-				"Fufu, the instincts of a secretary is not to be ignored, you know~?"
+				"Heehee! Never underestimate a secretary's resolve!"
 			],
 			Chinese: [
-				"哼哼，不能轻视书记的行动力哟～"
+				"嘿嘿！可别小瞧秘书的执行力唷！"
 			],
 			TraditionalChinese: [
 				"哼哼！書記的行動力，可是不容小覷的唷～！"
 			],
 			Korean: [
 				"후후! 서기의 행동력을 얕보면 안 되거든요!"
-			]
+			],
+			Thai: ["ฮุฮุ! อย่าดูถูกความสามารถ ของเลขานุการสิคะ!"]
 		}
 	},
 	{
@@ -129,12 +133,12 @@ const AUDIO_DETAIL = [
 				"靴下に空いた穴の謎、とか……！"
 			],
 			English: [
-				"I know! While we're on it what about we go on uncovering Sensei's mysteries too?",
-				"Like the mysterious hole in their sock.. maybe!"
+				"Ooh! Maybe while I'm at it, I can find out your secrets too...!",
+				"Like, why do you have holes in your socks?"
 			],
 			Chinese: [
-				"有了！趁着这份势头，将老师的秘密全部逼迫出来吧？",
-				"比如袜子上的洞的谜题什么的！"
+				"啊！来都来了，要不再探索一下老师的秘密呢……？",
+				"比如老师有没有穿着破了洞的袜子之类的……！"
 			],
 			TraditionalChinese: [
 				"啊對了！不如趁勢，來一窺老師的祕密吧……？",
@@ -143,7 +147,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"그렇지! 이 기세로 선생님의 비밀까지 파헤쳐 볼까요……?",
 				"양말에 난 구멍의 비밀, 같은……!"
-			]
+			],
+			Thai: ["จริงด้วย! ในเมื่อเป็นอย่างนี้ ก็ขุดคุ้ยความลับของคุณครูเลยดีมั้ยนะ...?","อย่างเช่นความลับที่ว่า ถุงเท้าเป็นรู...!"]
 		}
 	},
 	{
@@ -153,12 +158,12 @@ const AUDIO_DETAIL = [
 				"ご、ごめんなさ～い！出してください～！"
 			],
 			English: [
-				"Eh!? Bad girls get trapped under the desk..!?",
-				"I- I'm sorry~! Let me out~!"
+				"What?! Your secret is you lock naughty students up under your desk...?",
+				"I-I'm sorry! Please forgive me!"
 			],
 			Chinese: [
-				"欸！要让捣乱的学生尝尝桌下禁闭的处罚...！？",
-				"对，对不起！放我出去吧！"
+				"咦？老，老师！怎么把出口堵住了呀？！",
+				"不行啦，这里太挤啦~！拜托放我出去！"
 			],
 			TraditionalChinese: [
 				"咦！？要對調皮的孩子處以「關在桌子底下之刑」……！？",
@@ -167,7 +172,8 @@ const AUDIO_DETAIL = [
 			Korean: [
 				"엣?! 짓궂은 아이는 '책상 아래에 가두는 형'에 처한다고요……?!",
 				"죄, 죄송합니다~! 나가게 해주세요~!"
-			]
+			],
+			Thai: ["คะ?! เด็กซุกซนจะถูกลงโทษ ให้โดนขังไว้ใต้โต๊ะ งั้นเหรอคะ...?!","ขะ... ขอโทษด้วยค่ะ~! ปล่อยฉันออกไปเถอะค่ะ~!"]
 		}
 	}
 ];
@@ -279,7 +285,7 @@ function playVoiceline() {
 			track.play().catch(finish);
 
 			if (dialogBox) {
-				textbox.textContent = dialog[window.selectedLanguage][index];
+				textbox.textContent = getSubtitleText(dialog, window.selectedLanguage, index);
 				textbox.style.opacity = 1;
 			}
 		},
@@ -449,6 +455,16 @@ function setMouse(event) {
 	return { x: ax - canvas.width * positionX, y: ay - canvas.height * positionY };
 }
 
+function getSubtitleText(dialog, language, index) {
+	let text = dialog?.[language]?.[index];
+	if (text == null && language === 'Thai') {
+		language = 'English';
+		text = dialog?.[language]?.[index];
+	}
+	textbox.lang = subtitleLocales[language];
+	return text ?? "";
+}
+
 function updateSubtitleLanguage() {
 	let language = subtitleLanguagePreference;
 	if (language === 'auto') {
@@ -462,6 +478,8 @@ function updateSubtitleLanguage() {
 			language = 'Japanese';
 		} else if (primary === 'ko' || primary === 'korean' || primary === 'koreana') {
 			language = 'Korean';
+		} else if (primary === 'th' || primary === 'thai') {
+			language = 'Thai';
 		} else {
 			language = 'English';
 		}
@@ -471,7 +489,7 @@ function updateSubtitleLanguage() {
 	window.selectedLanguage = language;
 	textbox.lang = subtitleLocales[language];
 	const clip = currentTracks.at(-1);
-	if (dialogBox && clip) textbox.textContent = clip.dialog[language][clip.index];
+	if (dialogBox && clip) textbox.textContent = getSubtitleText(clip.dialog, language, clip.index);
 }
 
 function init() {
