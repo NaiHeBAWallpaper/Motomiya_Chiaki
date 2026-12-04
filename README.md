@@ -1,3 +1,5 @@
+![Motomiya Chiaki wallpaper preview](assets/loading.jpg)
+
 # Motomiya Chiaki
 
 A Blue Archive web wallpaper for Wallpaper Engine.
